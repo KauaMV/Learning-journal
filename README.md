@@ -9,3 +9,10 @@ in this range when the player reach it with the tag "player" the enemy will star
 # 24/11/2026 to 25/11/2026 / Player movement
 I had coded the basics of a player movement script for a 2d two direction game, like walk left to right and jump, also having a tag for
 Ground so the script know when the player cant jump anymore. In the script there is also the animation of walking, idle and jumping.
+
+# 08/12/2026 to 09/12/2026 / Player attack an enemy health
+
+At first I wanted to do a RPG level up system, but I notice I would need a lot more of components for it to work and some coding that
+I didn't still know how to do. So I decided to do an attacking code for the player. For this I also needed a enemy health system,
+so I coded a simple script where the enemy has 5 health, a variable called "dead" where if the health goes <= than 0 the enemy is 
+destroyed. For the attack, I made a box for the attack range, where it only appears when the player click the attack bottom.
