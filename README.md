@@ -5,12 +5,16 @@ My journal of what I learned.
 I have coded two kind of enemy behaviours. One is a simple patrol where the enemy patrol to point A, where there is a hit box that will turn
 back patrol to point B, doing the same and staying a loop, patrolling an area. The second one, is a enemy follow, the enemy will have an range
 in this range when the player reach it with the tag "player" the enemy will start following them until they get off of the range. It was the first
-coding a gizmo, since I didn't even knew about it.
+coding a gizmo, since I didn't even knew about it. Still need to think where I can use this in other codes.
 
-here is a screenshot of it:
+here is a screenshot of it and part of the code where I used gizmo:
 <img width="1582" height="630" alt="image" src="https://github.com/user-attachments/assets/f343aec1-16ac-40b1-8b62-eeae55028896" />
 
-
+ private void OnDrawGizmosSelected()
+ {
+     Gizmos.color = Color.green;
+     Gizmos.DrawWireSphere(transform.position, lineOfSite);
+ }
 
 # 24/11/2026 to 25/11/2026 / Player movement
 I had coded the basics of a player movement script for a 2d two direction game, like walk left to right and jump, also having a tag for
