@@ -8,7 +8,8 @@ in this range when the player reach it with the tag "player" the enemy will star
 coding a gizmo, since I didn't even knew about it.
 
 here is a screenshot of it:
-<img width="1565" height="746" alt="image" src="https://github.com/user-attachments/assets/26b5d3f1-e650-474f-b1b5-ae31a351cd1e" />
+<img width="1582" height="630" alt="image" src="https://github.com/user-attachments/assets/f343aec1-16ac-40b1-8b62-eeae55028896" />
+
 
 
 # 24/11/2026 to 25/11/2026 / Player movement
