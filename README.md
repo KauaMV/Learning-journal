@@ -35,4 +35,7 @@ where if the health goes <= than 0 the enemy is destroyed. For the attack, I mad
 the player click the attack bottom. I did player attack once, but it was different from this one, it was too long and too messy, I prefer
 this code I did with the help of my teacher. It is way cleaner and simplier.
 
+<img width="580" height="92" alt="image" src="https://github.com/user-attachments/assets/26760208-5544-49fd-aec0-58c73a353db2" />
+
+
 <img width="1487" height="472" alt="image" src="https://github.com/user-attachments/assets/f882e2e8-569e-4ccb-b3c8-df375198e591" />
