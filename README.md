@@ -23,6 +23,8 @@ test if the animations were working I made some simple sprites and animation of 
 
 <img width="857" height="488" alt="image" src="https://github.com/user-attachments/assets/96644ed1-796f-423d-94b2-257c0ae91961" />
 
+It was the first time I coded an animation for jumping, it was easy when I understood the how to code animation from the video of the 
+recoded lesson.
 
 # 08/12/2026 to 09/12/2026 / Player attack an enemy health
 
