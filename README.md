@@ -29,6 +29,10 @@ recoded lesson.
 # 08/12/2026 to 09/12/2026 / Player attack an enemy health
 
 At first I wanted to do a RPG level up system, but I notice I would need a lot more of components for it to work and some coding that
-I didn't still know how to do. So I decided to do an attacking code for the player. For this I also needed a enemy health system,
-so I coded a simple script where the enemy has 5 health, a variable called "dead" where if the health goes <= than 0 the enemy is 
-destroyed. For the attack, I made a box for the attack range, where it only appears when the player click the attack bottom.
+I didn't still know how to do. So I decided to do an attacking code for the player. For this I also needed a enemy health system, that
+i knew how to do since I already coded health system before, I did a simple script where the enemy has 5 health, a variable called "dead"
+where if the health goes <= than 0 the enemy is destroyed. For the attack, I made a box for the attack range, where it only appears when 
+the player click the attack bottom. I did player attack once, but it was different from this one, it was too long and too messy, I prefer
+this code I did with the help of my teacher. It is way cleaner and simplier.
+
+<img width="1487" height="472" alt="image" src="https://github.com/user-attachments/assets/f882e2e8-569e-4ccb-b3c8-df375198e591" />
