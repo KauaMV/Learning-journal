@@ -38,4 +38,5 @@ this code I did with the help of my teacher. It is way cleaner and simplier.
 <img width="580" height="92" alt="image" src="https://github.com/user-attachments/assets/26760208-5544-49fd-aec0-58c73a353db2" />
 
 
-<img width="1487" height="472" alt="image" src="https://github.com/user-attachments/assets/f882e2e8-569e-4ccb-b3c8-df375198e591" />
+<img width="1552" height="512" alt="image" src="https://github.com/user-attachments/assets/a9135100-a118-48fb-a80c-286fea468082" />
+
