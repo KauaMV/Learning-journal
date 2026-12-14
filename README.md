@@ -18,7 +18,11 @@ here is a screenshot of it and part of the code where I used gizmo:
 
 # 24/11/2026 to 25/11/2026 / Player movement
 I had coded the basics of a player movement script for a 2d two direction game, like walk left to right and jump, also having a tag for
-Ground so the script know when the player cant jump anymore. In the script there is also the animation of walking, idle and jumping.
+Ground so the script know when the player cant jump anymore. In the script there is also the animation of walking, idle and jumping. To
+test if the animations were working I made some simple sprites and animation of a simple black ghost:
+
+<img width="857" height="488" alt="image" src="https://github.com/user-attachments/assets/96644ed1-796f-423d-94b2-257c0ae91961" />
+
 
 # 08/12/2026 to 09/12/2026 / Player attack an enemy health
 
