@@ -1,9 +1,8 @@
 # Learning-journal
 My journal of what I learned.
 
-# 12/11/2026 / Enemies behaviour
-I have coded two kind of enemy behaviours. One is a simple patrol where the enemy patrol to point A, where there is a hit box that will turn
-back patrol to point B, doing the same and staying a loop, patrolling an area. The second one, is a enemy follow, the enemy will have an range
+# 12/11/2026 / Enememy behaviour
+The second one, is a enemy follow, the enemy will have an range
 in this range when the player reach it with the tag "player" the enemy will start following them until they get off of the range. It was the first
 coding a gizmo, since I didn't even knew about it. Still need to think where I can use this in other codes.
 
