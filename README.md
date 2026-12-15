@@ -42,3 +42,24 @@ this code I did with the help of my teacher. It is way cleaner and simplier.
 
 <img width="1552" height="512" alt="image" src="https://github.com/user-attachments/assets/a9135100-a118-48fb-a80c-286fea468082" />
 
+# 08/12/2026 / changing player movement script
+
+When I made the attacking script, I had a problem that the box collider of it wasn't turning when the player turned to the left.
+So I changed the player movement script, took out the spriteRenderer, making the gameobject rotate when I go left or right, with this
+the box collider will change directions aswell.
+
+```cs
+
+        if (desiredMovement.x > 0)
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 0);
+            animator.Play("Walk", -1);
+        }
+
+
+        if (desiredMovement.x < 0)
+        {
+            transform.rotation = Quaternion.Euler(0, -180, 0);
+            animator.Play("Walk", -1);
+        }
+```
