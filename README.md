@@ -10,11 +10,13 @@ coding a gizmo, since I didn't even knew about it. Still need to think where I c
 here is a screenshot of it and part of the code where I used gizmo:
 <img width="1582" height="630" alt="image" src="https://github.com/user-attachments/assets/f343aec1-16ac-40b1-8b62-eeae55028896" />
 
+```cs
  private void OnDrawGizmosSelected()
  {
      Gizmos.color = Color.green;
      Gizmos.DrawWireSphere(transform.position, lineOfSite);
  }
+```
 
 # 24/11/2026 to 25/11/2026 / Player movement
 I had coded the basics of a player movement script for a 2d two direction game, like walk left to right and jump, also having a tag for
